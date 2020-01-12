@@ -1,4 +1,4 @@
-
+```
 [features]
 	#If set true, tools may drop an item when they'll be used.
 	extraDrop = true
@@ -97,3 +97,4 @@
 		#Range: 0 ~ 4
 		"quartz tools harvestlevel" = 2
 
+```
