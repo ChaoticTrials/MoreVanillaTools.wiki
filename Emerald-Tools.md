@@ -1,10 +1,10 @@
-The Bone tools are crafted like normal vanilla tools but with emeralds blocks instead of iron/gold...
+The Bone tools are crafted like normal vanilla tools but with emeralds instead of iron/gold...
 ### Durability
-155
+3197
 ### Mining Level
-1 (like stone tools)
+3 (like diamond tools)
 ### Repairing Item
-Coal
+Emerald
 
-## Coal Pickaxe
-If you break Coal Ore with the Coal Pickaxe, there is a 0.5% chance to get dropped a special piece of coal. 
+## Emerald Pickaxe
+If you break Emerald Ore with the Emerald Pickaxe, there is a 0.5% chance to get dropped a special piece of emerald. 
