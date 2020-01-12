@@ -1,6 +1,6 @@
 The Bone tools are crafted like normal vanilla tools but with coal blocks instead of iron/gold...
 ### Durability
-206
+155
 ### Mining Level
 1 (like stone tools)
 ### Repairing Item
