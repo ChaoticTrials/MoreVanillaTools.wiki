@@ -1,4 +1,4 @@
-Welcome to the **MoreVanillaTools** wiki!
+Welcome to the **MoreVanillaTools** 1.14.4 wiki!
 
 Here you can find the default values for all the tools and information about which tool has which special ability. Only those tools are shown which has a special ability.
 
